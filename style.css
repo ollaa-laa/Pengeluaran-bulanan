@@ -6,21 +6,21 @@
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap');
 
 :root {
-  /* Latar belakang utama (Midnight Blue) sesuai image_403c01.png */
+  /* Latar belakang utama */
   --bg-page: #0B0E1A; 
   
-  /* Latar belakang kartu/card (Deep Navy) sesuai image_403c01.png */
+  /* Latar belakang kartu/card  */
   --bg-card: #181C2E; 
 
-  /* Teks utama dibuat terang agar kontras tinggi */
+  /* Teks utama dibuat terang  */
   --text-dark: #F4F5F7; 
   --text-muted: #8F95B2;
 
-  /* Warna aksen biru cerah menyala dari image_403c01.png */
+  /* Warna  biru cerah  */
   --accent-blue: #3B82F6; 
   --accent-light: #1E293B;
 
-  /* Warna status transaksi disesuaikan untuk Dark Mode */
+  /* Warna status transaksi  */
   --color-income: #10B981; 
   --bg-income: #115E59; 
   --color-expense: #F43F5E; 
